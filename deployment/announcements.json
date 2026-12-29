@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-30",
+    "title": {
+      "en": "API keys are now kept in memory only",
+      "ja": "API キーを保存しないようにしました",
+      "zh-Hans": "API 密钥不再写入浏览器存储"
+    },
+    "body": {
+      "en": "API keys are no longer written to your browser's storage. They are erased when you reload the page or close the tab, so enter them again when needed. To save a key, use your browser's password manager.\n\nSection 7 of the Privacy Policy has been revised to match. The revision takes effect on December 31, 2026.",
+      "ja": "API キーを、ブラウザの保存領域に書かないようにしました。ページを再読み込みするか、タブを閉じると消えるので、必要なときに入力し直してください。残したいときは、ブラウザのパスワード管理をお使いください。\n\nこれに合わせて、プライバシーポリシーの 7（API キーの扱い）を改定しました。改定は 2026 年 12 月 31 日から効力を生じます。",
+      "zh-Hans": "API 密钥不再写入浏览器的存储区域。重新加载页面或关闭标签页后即清除，需要时请重新输入。如需保存，请使用浏览器的密码管理功能。\n\n隐私政策第 7 条已相应修订，自 2026 年 12 月 31 日起生效。"
+    }
+  }
+]

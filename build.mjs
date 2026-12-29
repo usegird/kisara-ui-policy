@@ -38,4 +38,7 @@ run(`pnpm ${target.script}`);
 const output = join(root, target.output);
 rmSync(output, { recursive: true, force: true });
 cpSync(join(source, target.output), output, { recursive: true });
+if (process.argv[2] === 'app') {
+  cpSync(join(root, 'deployment/announcements.json'), join(output, 'announcements.json'));
+}
 console.log(`Built ${tag} (${commit.slice(0, 12)}) into ${target.output}`);

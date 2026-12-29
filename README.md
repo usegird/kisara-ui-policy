@@ -10,6 +10,7 @@ This repository holds what is specific to the official deployment at
 | `deployment/deployment.json` | Origins, contact and source URLs, revision and dates of the terms |
 | `deployment/legal/` | Terms of Use and Privacy Policy. The Japanese text is authoritative; the others are translations |
 | `deployment/messages/` | Interface texts that refer to the terms or to the operator |
+| `deployment/announcements.json` | Notices shown from the bell in the app. Raise `id` for each new notice |
 | `build.mjs` | Builds the public source with these settings |
 
 Do not put secrets here. Everything in `deployment/` ends up in the published files.
